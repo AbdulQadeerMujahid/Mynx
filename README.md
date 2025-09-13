@@ -1,2 +1,2 @@
 # Mynx
-an OTT platform (like netfkix)
+an OTT platform (like netflix)

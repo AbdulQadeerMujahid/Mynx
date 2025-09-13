@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg2"
+    tools:context=".Activity.MainActivity">
+
+    <ScrollView
+        android:background="@drawable/gb1"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="this is a scroll view"
+        >
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+           >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="What would you like to watch?"
+            android:textSize="18sp"
+            android:textColor="@color/white"
+            android:fontFamily="@font/lemon1"
+            android:layout_marginTop="20dp"
+            android:layout_centerHorizontal="true"
+            android:id="@+id/txt1"
+            />
+
+            <EditText
+                android:drawableStart="@drawable/baseline_search_24"
+               android:drawablePadding="8dp"
+                android:paddingLeft="10dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/rounded_edit"
+                android:layout_width="301dp"
+                android:layout_height="50dp"
+                android:textColor="@color/white"
+                android:hint="Search here...."
+                android:textColorHint="@color/white"
+                android:layout_below="@id/txt1"
+                android:layout_centerHorizontal="true"
+                android:id="@+id/search"
+                />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Popular movies"
+                android:textColor="@color/lightTan"
+                android:textSize="18sp"
+                android:fontFamily="@font/lemon1"
+                android:layout_below="@id/search"
+                android:layout_marginTop="35dp"
+                android:layout_marginLeft="15dp"
+                android:id="@+id/txt2"
+                />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@id/txt2"
+                android:id="@+id/rv1"
+                >
+
+            </androidx.recyclerview.widget.RecyclerView>
+            <ProgressBar
+                android:layout_below="@id/txt2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/pg1"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="50dp"
+                android:visibility="gone"
+                />
+            <ProgressBar
+                android:layout_below="@id/txt3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/pg2"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="50dp"
+                android:visibility="gone"
+                />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Upcoming movies"
+                android:textColor="@color/lightTan"
+                android:textSize="18sp"
+                android:fontFamily="@font/lemon1"
+                android:layout_below="@id/rv1"
+                android:layout_marginTop="35dp"
+                android:layout_marginLeft="15dp"
+                android:id="@+id/txt3"
+                />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv2"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@id/txt3"
+                >
+            </androidx.recyclerview.widget.RecyclerView>
+
+
+
+
+
+        </RelativeLayout>
+    </ScrollView>
+</RelativeLayout>
